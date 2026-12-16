@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sayfa bulunamadı | Sanat Perde</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    /* Bu sayfa her adreste açılabildiği için bütün yollar / ile başlar */
+    .yok { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 40px 20px; text-align: center; }
+    .yok-kutu { max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+    .yok-logo { width: 64px; height: 64px; border-radius: var(--radius); }
+    .yok-kod { font-family: var(--serif); font-size: 72px; line-height: 1; color: var(--kiremit); }
+    .yok h1 { font-size: 30px; }
+    .yok p { color: var(--metin-ikincil); }
+    .yok-en { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="yok">
+    <div class="yok-kutu">
+      <img class="yok-logo" src="/favicon.svg" alt="Sanat Perde">
+      <div class="yok-kod">404</div>
+      <h1>Aradığınız sayfa bulunamadı</h1>
+      <p>Adres yanlış yazılmış ya da sayfa taşınmış olabilir. Ana sayfadan devam edebilirsiniz.</p>
+      <p class="yok-en" lang="en">Page not found. You can continue from the home page.</p>
+      <a href="/" class="btn btn--primary">Ana sayfaya dön</a>
+    </div>
+  </main>
+</body>
+</html>
